@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    margin: 20px;
+    padding: 20px;
+    border:1px solid #49a752;
+}
+.header,
+.container,
+.footer {
+   margin-bottom: 20px;
+   padding: 10px;
+   border : 1px solid #4a30de;
+}
+
+.container {
+display: flex;
+graph: 20px;
+}
+
+.list {
+    flex: 1;
+    border: 1px solid #4a30de;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+.footer {
+    text-align: center;
+    background-color: #6b23c2;
+    margin-bottom: 0px;
+}
